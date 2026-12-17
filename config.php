@@ -7,10 +7,12 @@ $db_name = 'feedbacktool';
 
 // Link to use in emails to link to this site. MUST include the final slash (/).
 // Using https is recommended! For localhost testing, the example shows http only.
-$email_url = 'http://localhost/presentation-feedback/';
+$email_url = 'https://localhost/presentation-feedback/';
 
 // Where should emails appear to come from?
 $email_from = 'presentation-feedback-tool@example.org';
+// Who, if anyone should be notified if the recipient entered in the webinterface isn't reachable
+$email_bounce = 'presentation-feedback-tool-bounces@example.org';
 
 // How long are presentation codes valid for?
 $code_validity = 14; // Days
