@@ -57,7 +57,7 @@
 
 		$feedbackid = $db->insert_id;
 		$i = 0;
-		foreach ($_POST['q'] as $answer) {
+		foreach (($_POST['q'] ?? []) as $answer) {
 			$response = $db->escape_string($answer);
 			$db->query("INSERT INTO presentation_question_responses
 				(feedbackid, response, sequenceNumber)
